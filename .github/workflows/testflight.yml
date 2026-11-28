@@ -34,6 +34,8 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/chave"
           printf '%s' "$ASC_KEY_P8" > "$RUNNER_TEMP/chave/AuthKey.p8"
+      # Arquiva sem assinar: a assinatura de distribuição (App Store) é feita na exportação.
+      # Assinar aqui exigiria um perfil de desenvolvimento, que pede um aparelho cadastrado na equipe.
       - name: Arquiva (Release, build = número da execução)
         env:
           TEAM: ${{ secrets.APPLE_TEAM_ID }}
@@ -44,7 +46,7 @@ jobs:
             -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" \
             -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/chave/AuthKey.p8" -authenticationKeyID "$KID" -authenticationKeyIssuerID "$ISS" \
-            DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Automatic CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            DEVELOPMENT_TEAM="$TEAM" CODE_SIGNING_ALLOWED=NO CURRENT_PROJECT_VERSION=${{ github.run_number }} \
             archive
       - name: Exporta e envia ao App Store Connect (TestFlight)
         env:
