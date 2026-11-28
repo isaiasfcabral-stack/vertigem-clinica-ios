@@ -1,0 +1,6 @@
+{
+  "appId": "br.com.tavaressolucoes.vertigemclinica",
+  "appName": "Vertigem Clínica",
+  "webDir": "www",
+  "ios": { "contentInset": "never", "backgroundColor": "#f2f2f7", "scheme": "Vertigem Clinica" }
+}

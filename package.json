@@ -1,0 +1,20 @@
+{
+  "name": "vertigem-clinica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vertigem Clínica: avaliação da tontura aguda à beira do leito",
+  "scripts": {
+    "web": "node scripts/copiar-web.js",
+    "sync": "npm run web && npx cap sync ios",
+    "icones": "npx @capacitor/assets generate --ios --iconBackgroundColor '#0a66c2' --iconBackgroundColorDark '#0a66c2'"
+  },
+  "dependencies": {
+    "@capacitor/core": "7.6.10",
+    "@capacitor/ios": "7.6.10",
+    "@capacitor/filesystem": "7.1.9",
+    "@capacitor/share": "7.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.6.10"
+  }
+}
