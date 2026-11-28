@@ -2,7 +2,7 @@
 
 Este repositório é o app iOS nativo de **Vertigem Clínica** (Capacitor 7, Swift Package Manager), com ícone, tela de abertura, nome em português, manifesto de privacidade ("dados não coletados") e compartilhamento nativo do PDF.
 
-- Identificador do app (bundle ID): `br.com.tavaressolucoes.vertigemclinica`
+- Identificador do app (bundle ID): `br.com.tavaresti.vertigemclinica`
 - Versão: 1.0 (o número do build é definido automaticamente pela esteira)
 - Código do app web: `web/` (é copiado para `www/` e empacotado no app)
 
@@ -10,7 +10,7 @@ Este repositório é o app iOS nativo de **Vertigem Clínica** (Capacitor 7, Swi
 
 Feito uma vez:
 
-1. **App Store Connect → Apps → (+) Novo app.** Plataforma iOS, nome "Vertigem Clínica", idioma Português (Brasil), bundle ID `br.com.tavaressolucoes.vertigemclinica` (se ele não aparecer na lista, registre-o antes em developer.apple.com → Certificates, IDs & Profiles → Identifiers), SKU livre.
+1. **App Store Connect → Apps → (+) Novo app.** Plataforma iOS, nome "Vertigem Clínica", idioma Português (Brasil), bundle ID `br.com.tavaresti.vertigemclinica` (se ele não aparecer na lista, registre-o antes em developer.apple.com → Certificates, IDs & Profiles → Identifiers), SKU livre.
 2. **App Store Connect → Usuários e acesso → Integrações → App Store Connect API → Chaves da equipe → (+).** Crie uma chave com acesso **App Manager**. Anote o *Issuer ID* e o *Key ID* e baixe o arquivo `AuthKey_XXXX.p8` (só pode ser baixado uma vez).
 3. **GitHub → este repositório → Settings → Secrets and variables → Actions → New repository secret.** Crie quatro segredos:
    - `APPLE_TEAM_ID`: o Team ID (developer.apple.com → Membership details)
